@@ -1,0 +1,5 @@
+## Usage
+```javascript
+emergencyStopCommand()
+// returns '<!>'
+```

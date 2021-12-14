@@ -37,3 +37,7 @@
 ### [[Delete Sensor Command | Delete Sensor Command]]
 ### [[List Sensors Command | List Sensors Command]]
 ### [[List Sensors Status Command | List Sensors Status Command]]
+
+## Throttles
+### [[Emergency Stop Command | Emergency Stop Command]]
+### [[Throttle Command | Throttle Command]]
