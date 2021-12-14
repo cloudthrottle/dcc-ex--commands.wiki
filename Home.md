@@ -24,3 +24,7 @@
 ### [[Diagnostic RAM Command | Diagnostic RAM Command]]
 ### [[Diagnostic WiFi Command | Diagnostic WiFi Command]]
 ### [[Diagnostic WiThrottle Command | Diagnostic WiThrottle Command]]
+
+## EEPROMs
+### [[Erase Command | Erase Command]]
+### [[Store Command | Store Command]]
