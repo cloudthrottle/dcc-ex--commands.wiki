@@ -41,3 +41,11 @@
 ## Throttles
 ### [[Emergency Stop Command | Emergency Stop Command]]
 ### [[Throttle Command | Throttle Command]]
+
+## Turnouts
+### [[Define DCC Turnout Command | Define DCC Turnout Command]]
+### [[Define Servo Turnout Command | Define Servo Turnout Command]]
+### [[Define VPIN Turnout Command | Define VPIN Turnout Command]]
+### [[Delete Turnout Command | Delete Turnout Command]]
+### [[List Turnouts Command | List Turnouts Command]]
+### [[Turnout Command | Turnout Command]]
