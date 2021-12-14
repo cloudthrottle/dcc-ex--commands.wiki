@@ -1,5 +1,4 @@
-### Accessory Command
-#### Usage
+## Usage
 ```javascript
 const linearAddressOptions = {
   address: 1234,
@@ -22,7 +21,7 @@ const dualCoilAddressOptions = {
 accessoryCommand(dualCoilAddressOptions)
 // returns '<a 1234 2 1>'
 ```
-#### Type Definitions
+## Type Definitions
 ```typescript
 type ParseAddressParams = number | DualCoilAddress
 

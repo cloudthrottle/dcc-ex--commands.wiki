@@ -3,33 +3,10 @@
 
 
 ## Cabs
-### Cab Functions Command
-#### Usage
-```javascript
-const options = {
-  cab: 22,
-  func: 14,
-  value: 0
-}
+### [[Cab Functions Command | Cab Functions Command]]
 
-cabCommand(options)
-// returns '<F 22 14 0>'
-```
 
-### Forget All Cabs Command
-#### Usage
-```javascript
-forgetAllCabsCommand()
-// returns '<->'
-```
+### [[Forget All Cabs Command | Forget All Cabs Command]]
 
-### Forget Cab Command
-#### Usage
-```javascript
-const options = {
-  cab: 22
-}
 
-forgetCabCommand(options)
-// returns '<- 22>'
-```
+### [[Forget Cab Command | Forget Cab Command]]
