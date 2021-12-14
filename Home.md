@@ -31,3 +31,9 @@
 
 ## Powers
 ### [[Power Command | Power Command]]
+
+## Sensors
+### [[Define Sensor Command | Define Sensor Command]]
+### [[Delete Sensor Command | Delete Sensor Command]]
+### [[List Sensors Command | List Sensors Command]]
+### [[List Sensors Status Command | List Sensors Status Command]]
