@@ -16,3 +16,11 @@
 ### [[Write CV Bit Programming Command | Write CV Bit Programming Command]]
 ### [[Write CV Byte Main Command | Write CV Byte Main Command]]
 ### [[Write CV Byte Programming Command | Write CV Byte Programming Command]]
+
+## Diagnostics
+### [[Diagnostic Ack Command | Diagnostic Ack Command]]
+### [[Diagnostic Cabs Command | Diagnostic Cabs Command]]
+### [[Diagnostic Parser Command | Diagnostic Parser Command]]
+### [[Diagnostic RAM Command | Diagnostic RAM Command]]
+### [[Diagnostic WiFi Command | Diagnostic WiFi Command]]
+### [[Diagnostic WiThrottle Command | Diagnostic WiThrottle Command]]
