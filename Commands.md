@@ -1,5 +1,5 @@
 ## Accessories
-### [Accessory Command](Accessory Command)
+### [[Accessory Command | Accessory Command]]
 
 
 ## Cabs
