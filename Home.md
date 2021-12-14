@@ -28,3 +28,6 @@
 ## EEPROMs
 ### [[Erase Command | Erase Command]]
 ### [[Store Command | Store Command]]
+
+## Powers
+### [[Power Command | Power Command]]
