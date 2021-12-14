@@ -45,6 +45,24 @@ const options = {
   value: 0
 }
 
-cabCommand(params)
+cabCommand(options)
 // returns '<F 22 14 0>'
+```
+
+### Forget All Cabs Command
+#### Usage
+```javascript
+forgetAllCabsCommand()
+// returns '<->'
+```
+
+### Forget Cab Command
+#### Usage
+```javascript
+const options = {
+  cab: 22
+}
+
+forgetCabCommand(options)
+// returns '<- 22>'
 ```
