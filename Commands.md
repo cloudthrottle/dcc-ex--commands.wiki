@@ -1,5 +1,5 @@
 ## Accessories
-### [Accessory Command](./commands/accessories/accessory.md)
+### [Accessory Command](Accessory Command)
 
 
 ## Cabs
