@@ -32,6 +32,9 @@
 ## Powers
 ### [[Power Command | Power Command]]
 
+## Rosters
+### [[Roster Command | Roster Command]]
+
 ## Sensors
 ### [[Define Sensor Command | Define Sensor Command]]
 ### [[Delete Sensor Command | Delete Sensor Command]]
