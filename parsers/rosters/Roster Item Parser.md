@@ -4,14 +4,13 @@
 
 ```javascript
 const message = `<j 70 "My Loco">` // would come from the Command Station
-
-const commandParams = parseCommand(message)
-const rosterItem = rosterItemParser(commandParams)
+const rosterItem = rosterItemParser(message)
 
 console.log(rosterItem);
 
 // {
 //   key: 'j',
+//   parser: "rosterItemParser",
 //   params: {
 //     cabId: 70,
 //     display: 'My Loco',
@@ -26,14 +25,13 @@ console.log(rosterItem);
 
 ```javascript
 const message = `<j 70 "My Loco" "Flash/Ring/*Blast">` // would come from the Command Station
-
-const commandParams = parseCommand(message)
-const rosterItem = rosterItemParser(commandParams)
+const rosterItem = rosterItemParser(message)
 
 console.log(rosterItem);
 
 // {
 //   key: 'j',
+//   parser: "rosterItemParser",
 //   params: {
 //     cabId: 70,
 //     display: 'My Loco',

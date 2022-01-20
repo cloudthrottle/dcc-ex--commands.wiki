@@ -12,6 +12,7 @@ console.log(result);
 
 // {
 //   key: 'j',
+//   parser: "rosterItemParser",
 //   params: {
 //     cabId: 70,
 //     display: 'My Loco',
