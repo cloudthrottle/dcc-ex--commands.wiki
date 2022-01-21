@@ -117,11 +117,12 @@ Values `0` -> `127` (inclusive) result in a "Reverse" direction
 
 Values `128` -> `255` (inclusive) result in a "Forward" direction
 
-A normalised speed is calculated by subtracting `128` from the speed value of the Command Station.
+A normalised speed is calculated by subtracting `128` from the speed value of the Command Station 
+if the value is greater than or equal to `128`
 
-Speed value `0` equates to a `stop`.
+Normalised speed value `0` equates to a `stop`.
 
-Speed value `1` equates to an `emergency stop`. 
+Normalised speed value `1` equates to an `emergency stop`. 
 _In this library `emergency stop` is represented by a `-1` value_
 
 All other speed values are calculated as the `normalised speed - 1`
@@ -131,6 +132,7 @@ There are 29 function buttons.
 
 The value of the function buttons from the Command Station(`43`)
 is converted into a binary string (`101011`) and then the string is reversed (`110101`).
-This binary representation maps to the values for functions `'0'` -> `'5'` (inclusive).
+
+This binary representation (in this example) maps to the values for functions `'0'` -> `'5'` (inclusive).
 
 All other function values are assumed to be `0`
