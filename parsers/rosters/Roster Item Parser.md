@@ -18,7 +18,6 @@ console.log(rosterItem);
 //   },
 //   status: 'success'
 // }
-
 ```
 
 ### With button details
@@ -52,5 +51,4 @@ console.log(rosterItem);
 //   },
 //   status: 'success'
 // }
-
 ```
