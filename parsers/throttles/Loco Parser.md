@@ -1,4 +1,3 @@
-🚧🚧🚧 **TO BE REVIEWED [PR 3](https://github.com/cloudthrottle/dcc-ex--commands/pull/3)** 🚧🚧🚧
 ## Usage
 
 ```javascript
