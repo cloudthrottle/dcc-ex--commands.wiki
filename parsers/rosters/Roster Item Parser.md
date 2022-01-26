@@ -14,7 +14,7 @@ console.log(rosterItem);
 //   params: {
 //     cabId: 70,
 //     display: 'My Loco',
-//     functionButtons: []
+//     functionButtons: {}
 //   },
 //   status: 'success'
 // }
@@ -34,20 +34,20 @@ console.log(rosterItem);
 //   params: {
 //     cabId: 70,
 //     display: 'My Loco',
-//     functionButtons: [
-//       {
+//     functionButtons: {
+//       '0': {
 //         display: 'Flash',
 //         kind: 'toggle'
 //       },
-//       {
+//       '1': {
 //         display: 'Ring',
 //         kind: 'toggle'
 //       },
-//       {
+//       '2': {
 //         display: 'Blast',
 //         kind: 'press'
 //       }
-//     ]
+//     }
 //   },
 //   status: 'success'
 // }
