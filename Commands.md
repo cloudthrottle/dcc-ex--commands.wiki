@@ -20,6 +20,7 @@
 ## Diagnostics
 ### [[Diagnostic Ack Command | Diagnostic Ack Command]]
 ### [[Diagnostic Cabs Command | Diagnostic Cabs Command]]
+### [[Diagnostic ExRail Command | Diagnostic ExRail Command]]
 ### [[Diagnostic Parser Command | Diagnostic Parser Command]]
 ### [[Diagnostic RAM Command | Diagnostic RAM Command]]
 ### [[Diagnostic WiFi Command | Diagnostic WiFi Command]]
@@ -28,6 +29,18 @@
 ## EEPROMs
 ### [[Erase Command | Erase Command]]
 ### [[Store Command | Store Command]]
+
+## EX-Rail
+### [[Free Block Command | Free Block Command]]
+### [[Kill Task Command | Kill Task Command]]
+### [[Latch Sensor Command | Latch Sensor Command]]
+### [[Pause Command | Pause Command]]
+### [[Reserve Block Command | Reserve Block Command]]
+### [[Resume Command | Resume Command]]
+### [[Routes Command | Routes Command]]
+### [[Start Task Command | Start Task Command]]
+### [[Tasks Command | Tasks Command]]
+### [[Unlatch Sensor Command | Unlatch Sensor Command]]
 
 ## Powers
 ### [[Power Command | Power Command]]
